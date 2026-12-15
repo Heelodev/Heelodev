@@ -1,8 +1,8 @@
-# 👋 Welcome to HEELO
+# 👋 Welcome to heelo
 
 ### From Talking to Doing.
 
-HEELO is building an execution layer for AI agents, connecting AI reasoning with real-world tools and workflows.
+heelo is building an execution layer for AI agents, connecting AI reasoning with real-world tools and workflows.
 
 AI can generate plans, draft emails, and organize information. But turning those responses into reliable actions remains a challenge.
 
@@ -17,17 +17,17 @@ We're exploring how to bridge that gap.
 
 ### Follow Our Journey
 
-We're building, testing, and improving HEELO.
+We're building, testing, and improving heelo.
 
 Visit our website: https://heelo.dev
 
 Stay tuned for project updates, technical insights, and future demos.
 
-## 💬 Join the HEELO Community
+## 💬 Join the heelo Community
 
 Interested in AI agents, automation, and real-world tool execution?
 
-Join our Discord community to follow development updates, discuss ideas, and share feedback as we continue building HEELO.
+Join our Discord community to follow development updates, discuss ideas, and share feedback as we continue building heelo.
 
 👉 **Join us on Discord:** https://discord.gg/DqtEXzSbE
 
